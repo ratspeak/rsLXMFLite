@@ -1,5 +1,5 @@
 [workspace]
-resolver = "2"
+resolver = "3"
 exclude = ["tests/api"]
 
 [package]
@@ -24,7 +24,7 @@ unsafe_code = "forbid"
 [dependencies]
 rns-lite-core = { path = "../rsReticulumLite", version = "0.1.0" }
 # Signature verification on inbound messages; same no_std pin as rns-lite-core.
-ed25519-dalek = { version = "2", default-features = false, features = ["fast", "zeroize"] }
+ed25519-dalek = { version = "3", default-features = false, features = ["fast", "zeroize"] }
 sha2 = { version = "0.10", default-features = false }
 hkdf = { version = "0.12", default-features = false }
 
